@@ -1,0 +1,9 @@
+services:
+  meu-updater:
+    build: .
+    container_name: sistema-updater
+    # Aqui está o pulo do gato que o professor exigiu!
+    # Isso permite que o container acesse a API do Docker do seu Ubuntu.
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: unless-stopped
