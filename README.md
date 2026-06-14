@@ -32,6 +32,7 @@ Pré-requisitos: Ter o ambiente Linux com Docker e o plugin **Docker Compose V2*
 ## Dificuldades Encontradas e Aprendizados Obtidos
 * **Dificuldades:** 1. Lidar com pacotes legados no ambiente Linux. A versão antiga do `docker-compose` (v1) gerava falhas de leitura de atributos (`KeyError: 'ContainerConfig'`). Foi necessário migrar para o plugin oficial `docker compose` (V2).
   2. Entender o comportamento da API do Docker, percebendo que a recriação só deve ocorrer se a imagem remota efetivamente mudar, e não apenas se o container for removido manualmente.
+3. manutençao e desenvolvimento do projeto , onde tivemos que fazer testes e varias modificaçaoes utilizando de ferramentas como IA , para conseguirmos desenvolver o projeto
 * **Aprendizados:** 1. Compreensão prática de como orquestradores (como Watchtower) funcionam por trás dos panos, manipulando o socket `/var/run/docker.sock`.
   2. Estruturação de projetos em Python de forma modular (`__init__.py`, separação por diretórios).
-  3. Utilização intensa do terminal Linux (comandos nativos, editores de texto no terminal) para construir todo o ciclo de infraestrutura e automação.
+  3. Formas de monitorar containers e a flexibilidade em subir um container quando outro cair

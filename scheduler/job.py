@@ -1,5 +1,5 @@
 import time
-# Importamos as funções que criamos na outra pasta!
+# Importa as funções que foram criadas na outra pasta!
 from updater.core import verificar_atualizacao, atualizar_container
 
 def iniciar_monitoramento(nome_imagem, nome_container, intervalo_segundos):

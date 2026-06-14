@@ -16,7 +16,7 @@ def verificar_atualizacao(nome_imagem):
         
         # Compara a imagem baixada com a local
         if id_local != id_remoto:
-            # 2. Nova versão detectada (MENSAGEM EXATA DO PROFESSOR)
+            # 2. Nova versão detectada 
             print(f"Nova imagem detectada para {nome_imagem}")
             return True
         else:
@@ -40,7 +40,7 @@ def atualizar_container(nome_imagem, nome_container):
                 if bindings:
                     portas_novas[porta_container] = bindings[0]['HostPort']
         
-        # 3. Atualização automática (MENSAGENS EXATAS DO PROFESSOR)
+        # 3. Atualização automática 
         print("Parando container antigo")
         container_antigo.stop()
         
