@@ -1,5 +1,5 @@
 # Projeto — Atualização Automática de Containers Com Tag Latest(Updater)
-Equipe: Hugo Teixeira , Evandi Francisco , Jhonathan Gabriel
+Equipe: Hugo Teixeira , Evandi Francisco , Jonatas Gabriel
 
 ## Arquitetura da Solução
 O projeto foi desenvolvido em Python utilizando uma arquitetura modular para separar responsabilidades e facilitar a manutenção:
